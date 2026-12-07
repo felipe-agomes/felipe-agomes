@@ -6,11 +6,26 @@
 
 <table align="center">
   <tr>
-    <td align="center"><img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=felipe-agomes&theme=dracula&utcOffset=-3" height="150" alt="Horário mais produtivo" /></td>
-    <td align="center"><img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=felipe-agomes&theme=dracula" height="150" alt="Detalhes do perfil" /></td>
+    <td align="center">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=felipe-agomes&amp;theme=dracula&amp;utcOffset=-3&amp;bg_color=00000000&amp;border_color=00000000" />
+        <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=felipe-agomes&amp;theme=default&amp;utcOffset=-3&amp;bg_color=00000000&amp;border_color=00000000" height="150" alt="Horário mais produtivo" />
+      </picture>
+    </td>
+    <td align="center">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=felipe-agomes&amp;theme=dracula&amp;bg_color=00000000&amp;border_color=00000000" />
+        <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=felipe-agomes&amp;theme=default&amp;bg_color=00000000&amp;border_color=00000000" height="150" alt="Detalhes do perfil" />
+      </picture>
+    </td>
   </tr>
   <tr>
-    <td colspan="2" align="center"><img src="https://streak-stats.demolab.com?user=felipe-agomes&theme=dracula&card_width=780" width="100%" height="150" alt="Sequência de contribuições" /></td>
+    <td colspan="2" align="center">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=felipe-agomes&amp;theme=dracula&amp;card_width=780&amp;background=00000000&amp;border=00000000&amp;hide_border=true" />
+        <img src="https://streak-stats.demolab.com?user=felipe-agomes&amp;theme=default&amp;card_width=780&amp;background=00000000&amp;border=00000000&amp;hide_border=true" width="100%" height="150" alt="Sequência de contribuições" />
+      </picture>
+    </td>
   </tr>
 </table>
 
