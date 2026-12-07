@@ -5,10 +5,10 @@
 </picture>
 
 <div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=felipe-agomes&theme=dracula&utcOffset=-3" alt="Horário mais produtivo" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=felipe-agomes&theme=dracula" alt="Detalhes do perfil" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=felipe-agomes&theme=dracula&utcOffset=-3" width="320" alt="Horário mais produtivo" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=felipe-agomes&theme=dracula" width="520" alt="Detalhes do perfil" />
   <br />
-  <img src="https://streak-stats.demolab.com?user=felipe-agomes&theme=dracula" alt="Sequência de contribuições" />
+  <img src="https://streak-stats.demolab.com?user=felipe-agomes&theme=dracula" width="495" alt="Sequência de contribuições" />
 </div>
 
 <br />
