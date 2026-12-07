@@ -26,7 +26,7 @@
 
 <h3 align="center">🐍 Python & Backend</h3>
 <p align="center">
-  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=python,fastapi,postgres,redis,docker,linux,bash,githubactions&perline=8" alt="Python, FastAPI, PostgreSQL, Redis, Docker, Linux, Bash, GitHub Actions" /></a>
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=python,fastapi,postgres,redis&perline=4" alt="Python, FastAPI, PostgreSQL, Redis" /></a>
 </p>
 
 <h3 align="center">🎨 Frontend</h3>
@@ -34,17 +34,12 @@
   <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=typescript,javascript,react,next,vite,tailwind,html,css,nodejs,bun,jest,vitest&perline=12" alt="TypeScript, JavaScript, React, Next.js, Vite, Tailwind, HTML, CSS, Node, Bun, Jest, Vitest" /></a>
 </p>
 
-<h3 align="center">☕ Java & .NET</h3>
+<h3 align="center">☕ Java</h3>
 <p align="center">
-  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=java,spring,hibernate,maven,eclipse,idea,cs,dotnet,visualstudio&perline=9" alt="Java, Spring, Hibernate, Maven, Eclipse, IntelliJ IDEA, C#, .NET, Visual Studio" /></a>
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=java,spring,hibernate,maven,eclipse,idea&perline=6" alt="Java, Spring, Hibernate, Maven, Eclipse, IntelliJ IDEA" /></a>
 </p>
 
-<h3 align="center">⚙️ C/C++, Mobile & Neovim</h3>
+<h3 align="center">🛠️ Ferramentas, Infra & Editor</h3>
 <p align="center">
-  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=c,cpp,cmake,kotlin,dart,flutter,swift,androidstudio,lua,neovim&perline=10" alt="C, C++, CMake, Kotlin, Dart, Flutter, Swift, Android Studio, Lua, Neovim" /></a>
-</p>
-
-<h3 align="center">🛠️ Ferramentas</h3>
-<p align="center">
-  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=git,github,postman,regex&perline=4" alt="Git, GitHub, Postman, Regex" /></a>
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=docker,linux,bash,githubactions,git,github,postman,regex,neovim,lua&perline=10" alt="Docker, Linux, Bash, GitHub Actions, Git, GitHub, Postman, Regex, Neovim, Lua" /></a>
 </p>
