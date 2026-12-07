@@ -9,11 +9,10 @@
     <td align="center"><img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=felipe-agomes&theme=dracula&utcOffset=-3" height="150" alt="Horário mais produtivo" /></td>
     <td align="center"><img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=felipe-agomes&theme=dracula" height="150" alt="Detalhes do perfil" /></td>
   </tr>
+  <tr>
+    <td colspan="2" align="center"><img src="https://streak-stats.demolab.com?user=felipe-agomes&theme=dracula&card_width=780" width="100%" height="150" alt="Sequência de contribuições" /></td>
+  </tr>
 </table>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=felipe-agomes&theme=dracula" width="495" alt="Sequência de contribuições" />
-</p>
 
 <br />
 
