@@ -4,21 +4,36 @@
   <img alt="Snake animation" src="https://raw.githubusercontent.com/felipe-agomes/felipe-agomes/output/github-contribution-grid-snake.svg" />
 </picture>
 
- | [![GitHub Commits](http://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=felipe-agomes&theme=dracula&utcOffset=-3)](https://github.com/vn7n24fzkq/github-profile-summary-cards) | [![GitHub Details](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=felipe-agomes&theme=dracula)](https://github.com/vn7n24fzkq/github-profile-summary-cards) |  
- | ----------- | ----------- |
-
-
- 
-<div align="center" >
-    <a href="https://skillicons.dev">
-        <img src="https://skillicons.dev/icons?i=vscode,eclipse,neovim,java,maven,spring,hibernate,javascript,typescript,css,html,react,next,nodejs,express,jest,mongodb,postgres,git,github,linux,bash,docker,postman,regex,obsidian"/>
-    </a>
-    <br/>
-
-</div>
-
-
-##
 <div align="center">
-    <img src="https://github-profile-trophy.vercel.app/?username=felipe-agomes&row=1&column=6&theme=dracula&margin-w=15&margin-h=15"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=felipe-agomes&theme=dracula&utcOffset=-3" alt="Horário mais produtivo" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=felipe-agomes&theme=dracula" alt="Detalhes do perfil" />
+  <br />
+  <img src="https://streak-stats.demolab.com?user=felipe-agomes&theme=dracula" alt="Sequência de contribuições" />
 </div>
+
+<br />
+
+<h3 align="center">🐍 Python & Backend</h3>
+<p align="center">
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=python,fastapi,postgres,redis,docker,linux,bash,githubactions&perline=8" alt="Python, FastAPI, PostgreSQL, Redis, Docker, Linux, Bash, GitHub Actions" /></a>
+</p>
+
+<h3 align="center">🎨 Frontend</h3>
+<p align="center">
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=typescript,javascript,react,next,vite,tailwind,html,css,nodejs,bun,jest,vitest&perline=12" alt="TypeScript, JavaScript, React, Next.js, Vite, Tailwind, HTML, CSS, Node, Bun, Jest, Vitest" /></a>
+</p>
+
+<h3 align="center">☕ Java & .NET</h3>
+<p align="center">
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=java,spring,hibernate,maven,eclipse,idea,cs,dotnet,visualstudio&perline=9" alt="Java, Spring, Hibernate, Maven, Eclipse, IntelliJ IDEA, C#, .NET, Visual Studio" /></a>
+</p>
+
+<h3 align="center">⚙️ C/C++, Mobile & Neovim</h3>
+<p align="center">
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=c,cpp,cmake,kotlin,dart,flutter,swift,androidstudio,lua,neovim&perline=10" alt="C, C++, CMake, Kotlin, Dart, Flutter, Swift, Android Studio, Lua, Neovim" /></a>
+</p>
+
+<h3 align="center">🛠️ Ferramentas</h3>
+<p align="center">
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=git,github,postman,regex&perline=4" alt="Git, GitHub, Postman, Regex" /></a>
+</p>
